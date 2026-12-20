@@ -1,5 +1,9 @@
 # Return my XP farm
 
+<!-- site-link -->
+This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Return-my-xp-farm/) with a Russian translation.
+<!-- /site-link -->
+
 Drops XP and gold from zombified piglins even when they weren't killed by a
 player, as long as they were angry at one.
 
