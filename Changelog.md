@@ -1,30 +1,34 @@
-# Return my XP farm changelog
+---
+source: 007a54ed1d4babaee025a35e1efe00a419889444
+---
+
+# Список изменений
 
 [Return my XP farm](Home)
 
 ## [2.1.1] - 2026-08-16
 
-### Added
+### Добавлено
 
-- NeoForge 1.21.5 - 1.21.11 support.
-- A build of the current version for Fabric 1.21.5 - 1.21.11.
-- Minecraft 26.3 and 26.4 support.
+- Поддержка NeoForge 1.21.5 - 1.21.11.
+- Сборка текущей версии для Fabric 1.21.5 - 1.21.11.
+- Поддержка Minecraft 26.3 и 26.4.
 
 ## [2.1.0] - 2026-07-04
 
-### Added
+### Добавлено
 
-- Minecraft 26.1 and 26.2 support.
-- NeoForge support.
+- Поддержка Minecraft 26.1 и 26.2.
+- Поддержка NeoForge.
 
 ## [2.0.0] - 2025-01-08
 
-### Added
+### Добавлено
 
-- Minecraft 1.21.5 support (from snapshot 25w02a), later extended to 1.21.11. Fabric only.
+- Поддержка Minecraft 1.21.5 (начиная со снапшота 25w02a), позже расширенная до 1.21.11. Только Fabric.
 
 ## [1.2.0] - 2024-12-09
 
-### Added
+### Добавлено
 
-- Minecraft 1.16-pre2 - 1.16-pre6 support. Fabric only.
+- Поддержка Minecraft 1.16-pre2 - 1.16-pre6. Только Fabric.

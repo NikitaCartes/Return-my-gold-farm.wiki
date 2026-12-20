@@ -1,28 +1,27 @@
+---
+source: 8a42fb16b70daa0cd516d0aad1d6aba366de1ab4
+---
+
 # Return my XP farm
 
-<!-- site-link -->
-This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Return-my-xp-farm/) with a Russian translation.
-<!-- /site-link -->
+Выбрасывает опыт и золото из зомбифицированных пиглинов, даже если их убил не игрок, при условии, что они были на него злы.
 
-Drops XP and gold from zombified piglins even when they weren't killed by a
-player, as long as they were angry at one.
+## Что исправляет мод
 
-## What it fixes
+Этот мод заново вводит [MC-56653](https://bugs.mojang.com/browse/MC/issues/MC-56653).
 
-This mod re-introduces [MC-56653](https://bugs.mojang.com/browse/MC/issues/MC-56653).
-
-## Supported versions
+## Поддерживаемые версии
 
 - Fabric: 1.21.5 - 1.21.10, 1.21.11, 26.1+
 - NeoForge: 1.21.5 - 1.21.10, 1.21.11, 26.1+
 
-## Links
+## Ссылки
 
 - [GitHub](https://github.com/NikitaCartes/Return-my-gold-farm)
 - [Modrinth](https://modrinth.com/mod/return-my-gold-farm)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/return-my-gold-farm)
 - [Discord](https://discord.gg/UY4nhvUzaK)
 
-## Changelog
+## Список изменений
 
-The changelog is on a separate page: [Changelog](Changelog).
+Список изменений находится на отдельной странице: [Список изменений](Changelog).
