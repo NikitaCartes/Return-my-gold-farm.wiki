@@ -4,8 +4,8 @@
 This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Return-my-xp-farm/) with a Russian translation.
 <!-- /site-link -->
 
-Drops XP and gold from zombified piglins even when they weren't killed by a
-player, as long as they were angry at one.
+Makes zombified piglins drop XP and gold even when a player did not kill them,
+if they were angry at a player.
 
 ## What it fixes
 
